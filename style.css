@@ -1,0 +1,209 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body */
+body {
+  background: linear-gradient(135deg, #e0f7fa, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 10px 20px;
+}
+
+/* Portfolio Card (Everything inside this) */
+.portfolio-card {
+  background: #fff;
+  width: 100%;
+  max-width: 1000px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Header Inside Card */
+header {
+  background-color: #393e3f;
+  color: #fff;
+  padding: 20px 40px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.name {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  transition: opacity 0.3s;
+}
+
+.nav-links li a:hover {
+  opacity: 0.8;
+}
+
+/* Home Section */
+.home-section {
+  padding: 20px;
+}
+
+.home-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.home-text {
+  flex: 1;
+  min-width: 250px;
+}
+
+.home-text h1 {
+  font-size: 2.2rem;
+  color: #222;
+}
+
+.home-tagline {
+  font-size: 1.1rem;
+  color: #060707;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.home-image {
+  flex: 1;
+  text-align: center;
+}
+
+.home-image img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 6px solid #030404;
+  object-fit: cover;
+}
+
+/* Section Headings */
+h2 {
+  text-align: center;
+  color: #222;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+/* About Section */
+.about-section {
+  padding: 40px;
+  margin-top: -50px;
+  text-align: center;
+}
+
+.about-content {
+  font-size: 1.05rem;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* Resume Section */
+#resume {
+  text-align: center;
+  padding: 10px;
+  margin-bottom: 10px;
+  margin-top: -45px;
+}
+
+
+.btn {
+  display: inline-block;
+  background-color: #00bcd4;
+  color: white;
+  padding: 10px 20px;
+  margin-bottom: 40px;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #0097a7;
+}
+
+/* Contact Section */
+#contact {
+  text-align: center;
+  padding: 25px 20px;
+  margin-bottom: 10px;
+  margin-top: -60px;
+}
+
+#contact a {
+  color: #00bcd4;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background-color: #f1f1f1;
+  text-align: center;
+  padding: 15px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .home-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links {
+    justify-content: center;
+  }
+
+  .home-image img {
+    width: 180px;
+    height: 180px;
+  }
+}
